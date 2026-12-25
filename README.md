@@ -28,9 +28,9 @@ Se implementa un modelo basado en ecuaciones diferenciales de segundo orden, uti
 
 Análisis de un mapa discreto definido por:
 
-\[
+$$
 x_{n+1}=x_n(1+\mu-x_n)
-\]
+$$
 
 Se estudia la influencia del parámetro \(\mu\) y de las condiciones iniciales sobre la evolución del sistema.
 
